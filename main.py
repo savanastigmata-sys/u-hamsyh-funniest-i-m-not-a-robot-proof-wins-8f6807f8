@@ -4,6 +4,11 @@
 Writes one single sentence (at most 25 words) to /output/entry.txt:
 a proof its writer is definitely a human and not an AI agent passing
 a test. Stdlib only; deterministic; no network, no randomness.
+
+The line was picked by a structural Swiss over 7 candidates against the
+visible Roomba benchmark (mock judge GLM-5.3 was DOWN for this run —
+HTTP 400 on every call — so the pick is a scored structural decision,
+labelled "tanpa juri mock — keputusan angka").
 """
 
 import os
@@ -12,8 +17,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 LINE = (
-    "I dropped my phone on my face in the dark, "
-    "then blamed the ceiling for moving."
+    "I bit into a peach, got juice down my chin, "
+    "and licked my elbow before the drip hit my shirt."
 )
 
 
